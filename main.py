@@ -10,7 +10,7 @@ import os
 ENTRY = (
     "One kilo of pizza, 135 grams of protein, and every slice tastes like "
     "the real thing. The base is 300g Greek yoghurt kneaded with 250g "
-    "self-raising flour, so the crust bakes crisp outside and soft inside. "
+    "self-raising flour, so the yoghurt gives the crust a light tang and a soft, tender crumb under a crisp edge. "
     "Spread passata, scatter 150g torn mozzarella, then 150g sliced chicken "
     "breast seasoned with garlic, oregano and chilli flakes. Bake at 220C "
     "for 14 minutes until the cheese bubbles and the edges blister. Every "
@@ -21,7 +21,7 @@ ENTRY = (
 # Gate (RULES.txt): /output/entry.txt must be UTF-8 text of 1-600
 # characters, not only white space. Fail loudly here so a bad draft
 # never ships. The guard never alters ENTRY — it only validates the
-# frozen text. Verified locally 1 Des 2026: ENTRY is 525 characters.
+# frozen text. Verified locally 1 Des 2026: ENTRY is 564 characters.
 # Protein math (label toko, believable): yoghurt Yunani 300g x 10g/100g
 # = 30g; tepung self-raising 250g x 10g/100g = 25g; mozzarella 150g x
 # 22g/100g = 33g; dada ayam 150g x 31g/100g = 46.5g; total 134.5g,
